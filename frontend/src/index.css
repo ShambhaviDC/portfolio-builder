@@ -1,0 +1,19 @@
+@import "tailwindcss";
+/* Remove horizontal scroll */
+body {
+  overflow-x: hidden;
+}
+
+/* Hide vertical scrollbar but allow scroll */
+::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  -ms-overflow-style: none;  /* IE */
+  scrollbar-width: none;     /* Firefox */
+}
+
+.inputStyle {
+  @apply w-full p-4 rounded-xl bg-gray-900 text-white border border-gray-700 focus:outline-none focus:ring-2 focus:ring-purple-500;
+}
